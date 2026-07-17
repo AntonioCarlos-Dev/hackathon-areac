@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "backend.Controllers.RegistroController",
+    "Method": "Get",
+    "RelativePath": "api/Registro",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "backend.Controllers.RegistroController",
+    "Method": "Post",
+    "RelativePath": "api/Registro",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "novoRegistro",
+        "Type": "backend.Data.Registro",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
